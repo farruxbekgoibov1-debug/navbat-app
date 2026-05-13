@@ -1,0 +1,2 @@
+# navbat-app
+o'quvchi
